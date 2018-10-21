@@ -1,3 +1,19 @@
+| CW | Team 1        | Team 2  | Team 3 |
+|:--:|:--------------|:--------|:-------|
+| 42 | All: Group Formation, Task Distribution |
+| 43 | All: Risk Report, SWOT Analysis, Proof of working development environment|
+| 44 |     |      |     |
+| 45 |     |      |     |
+| 46 |     |      |     |
+| 47 |     |      |     |
+| 48 |     |      |     |
+| 49 |     |      |     |
+| 50 |     |      |     |
+| 51 - 1 | Christmas Vacation Time |
+| 2 | All: Code Freeze |
+| 3 |     |      |     |
+| 4 | All: Final Presentation, Submission of Proress Report |
+
 Below is the list of all the tasks planned for IDA in WS18/19 along with their respective task descriptions:
 
 ### 1. IDA-NLE (Natural Language Engine): 
