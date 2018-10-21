@@ -1,6 +1,6 @@
 Below is the list of all the tasks planned for IDA in WS18/19 along with their respective task descriptions:
 
-### IDA-NLE (Natural Language Engine): 
+### 1. IDA-NLE (Natural Language Engine): 
 1. Will use dependency graphs to identify the context of the conversation.
 2. Upon identifying the topic, it will initiate a conversation thread for that topic using the description provided by the developer.
 #### Task Description:
@@ -13,7 +13,7 @@ In our first engine model we will only allow user to go through the conversation
 
 The document should have prospects of providing description for Help/Hint to user.
 
-### User Workspace Persistence:
+### 2. User Workspace Persistence:
 1. Admin portal for User CRUD operations
 2. User logon handling
 3. User activity and workspace persistence
@@ -23,38 +23,38 @@ The document should have prospects of providing description for Help/Hint to use
 A user will be able to save their current progress and log back on to the same screen. Also, the custom defined/generated tables using filtering/clustering/joins will be stored and tagged to the individual user for future reference. 
 User will be allowed to manage their data on a separate screen.
 
-### Storyboard Creation:
+### 3. Storyboard Creation:
 Storyboard feature for the user to generate a storyboard based on the operations performed in the current workspace. A stoyboard will provide user a separate url that they can share with others as a report/result of their data analysis
 
-### Visualizations as plugin:
+### 4. Visualizations as plugin:
 Coming up with a description format for visualizations that can be directly plugged into IDA with help of a generic visualization framework.
 
-### Uniform Dataset Format:
+### 5. Uniform Dataset Format:
 Choosing uniform dataset format that can provide ease of performing operations such as (joins/filter/sort/elastic search etc).
 Also, implementation of adapters that can convert csv, xml and sql data into the choosen format.
 
-### Testing: 
+### 6. Testing: 
 1. JUnit Test cases for backend code
 2. Test cases for UI Based code
 3. Manual Testing as an end user
 
-### Speech to Text Conversion:
+### 7. Speech to Text Conversion:
 Implementation of API to provide speech to text input for IDA
 
-### Deployment Automation:
+### 8. Deployment Automation:
 Automating the deployment of IDA's required resources onto the remote machine. (Jenkins can be used)
 
-### UI Beautification:
+### 9. UI Beautification:
 Designing a better and more responsive UI + fixing the existing UI shortcomings/bugs.
 
-### DataDumps as plugin:
+### 10. DataDumps as plugin:
 1. Better scraping of scikit documentation
 2. Designing uniform format for datadump in order to enable IDA to understand and call any library on python and java. (for now)
 
-### Logs Creation:
+### 11. Logs Creation:
 1. Using Spring AoP to provide universal logging of all the exceptions and method calls.
 
-### Wiki Creation:
+### 12. Wiki Creation:
 1. Wiki for end users to understand how to utilise IDA efficiently
 2. Wiki for developers to allow them to know "how to"s of IDA
 
