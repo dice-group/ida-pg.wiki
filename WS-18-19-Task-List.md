@@ -1,7 +1,7 @@
 Below is the list of all the tasks planned for IDA in WS18/19 along with their respective task descriptions:
 
 ### 1. IDA-NLE (Natural Language Engine): 
-1. Will use dependency graphs to identify the context of the conversation.
+1. Will use dependency graphs to identify the context and extract information from the conversation.
 2. Upon identifying the topic, it will initiate a conversation thread for that topic using the description provided by the developer.
 #### Task Description:
 Coming up with an implementation of natural language engine that facilitates developers to describe a criteria to receive invocation from the engine.
