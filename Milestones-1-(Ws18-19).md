@@ -16,7 +16,7 @@
 | Start Date        | 2018-10-23 |   
 | End Date          | 2018-11-30 |  
 | Tasks             | **Task 1.0** Study the current code and decide upon the shortcoming/bugs<br> **Task 1.1** Implement new fixes |   
-| Deliverable       | Deliverable 0 - A more responsive UI with error and bugs fixes |
+| Deliverable       | **Deliverable 1.0** - A more responsive UI with error and bugs fixes |
 | Responsible Member(s)       | Nabil |
 
 | Work package Name | DataDumps as plugin |
