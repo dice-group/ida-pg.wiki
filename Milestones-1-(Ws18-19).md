@@ -19,3 +19,12 @@
 | Deliverable       | Deliverable 0 - A more responsive UI with error and bugs fixes |
 | Responsible Member(s)       | Nabil |
 
+| Work package Name | DataDumps as plugin |
+| ----------------- | ----------------- | 
+| ID                | 2 | 
+| Summary           | Implement a flexible documentation scraper. Design a universal datadump format that can be used to generate calls to arbitrary Python or Java libraries. | 
+| Start Date        | 2018-10-23 |   
+| End Date          | 2018-11-30 |  
+| Tasks             | **Task 2.0** Research scraping approaches. Determine the flexibility and configurability that will be necessary for the scraper.<br>**Task 2.1** Develop the configurable scraper.<br>**Task 2.2** Configure the scraper for scikit and possibly other libraries.<br>**Task 2.3** Implement a reader for the scraper results that can trigger calls to scraped APIs. |   
+| Deliverable       | **Deliverable 2.0** Configurable documentation scraper<br>**Deliverable 2.1** Scraper configurations for scikit and possibly another library (TBD)<br>**Deliverable 2.2** Scraped documentation datadumps<br>**Deliverable 2.3** Datadump reader and library caller |
+| Responsible Member(s)       | Clemens |
