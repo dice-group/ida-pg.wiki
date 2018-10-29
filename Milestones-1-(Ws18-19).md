@@ -4,9 +4,9 @@
 | Summary           | Coming up with a description format for visualizations that can be directly plugged into IDA with help of a generic visualization framework. | 
 | Start Date        | 2018-10-23 |   
 | End Date          | 2018-11-30 |  
-| Tasks             | Task 0.0 Study all the current visualizations and decide upon a common specification document.<br> Task 0.1 Generate documents for the visualizations.<br> Task 0.2 Develop logic for IDA backend and frontend to invoke the visualization  |   
-| Deliverable       | Deliverable 0 - A working demonstration with the plugin visualizations of bar-graphs, force-directed graphs, venn diagram, sequence sunburst and hex-map. |
-| Responsible Member(s)       | Nikit |
+| Tasks             | **Task 0.0** Study all the current visualizations and decide upon a common specification document.<br> Task 0.1 Generate documents for the visualizations.<br>**Task 0.2** Develop logic for IDA backend and frontend to invoke the visualization  |   
+| Deliverable       | **Deliverable 0** - A working demonstration with the plugin visualizations of bar-graphs, force-directed graphs, venn diagram, sequence sunburst and hex-map. |
+| Responsible Member(s)       | Faisal, Nikit |
 
 
 | Work package Name | UI Beautification |
@@ -58,3 +58,13 @@
 | Tasks             | **Task 1.0** Doing research on existing speech to text conversion apps. <br>**Task 1.1** Implementation/Adaptation of app to convert speech to text.<br> |   
 | Deliverable       | **Deliverable 1.0** REST API providing end point for speech to text conversion.<br> |
 | Responsible Member(s)       | Ali, Deepak|
+
+| Work package Name | Implementation of JUnit Tests |
+| ----------------- | ----------------- | 
+| ID                | 6 | 
+| Summary           | Implementation of JUnit tests for all the method calls involved in the following functionalities: <br> 1. Load Dataset <br> 2. BarGraph Generation <br> 3. Force Directed Graph Generation <br> 4. Data Clustering  | 
+| Start Date        | 2018-10-30 |   
+| End Date          | 2018-11-30 |  
+| Tasks             | **Task 6.0** Finding all the method calls for the aforementioned functionalities  <br>**Task 6.1** Implementation of JUnit Test cases for all the methods<br>**Task 6.2** Ensuring the maximum possible code coverage through codecov|   
+| Deliverable       | **Deliverable 6.0** JUnit tests implementation for IDA<br> |
+| Responsible Member(s)       | Nilanjan, Anu, Maqbool, Asjad|
