@@ -28,3 +28,14 @@
 | Tasks             | **Task 2.0** Research scraping approaches. Determine the flexibility and configurability that will be necessary for the scraper.<br>**Task 2.1** Develop the configurable scraper.<br>**Task 2.2** Configure the scraper for scikit and possibly other libraries.<br>**Task 2.3** Implement a reader for the scraper results that can trigger calls to scraped APIs. |   
 | Deliverable       | **Deliverable 2.0** Configurable documentation scraper<br>**Deliverable 2.1** Scraper configurations for scikit and possibly another library (TBD)<br>**Deliverable 2.2** Scraped documentation datadumps<br>**Deliverable 2.3** Datadump reader and library caller |
 | Responsible Member(s)       | Clemens |
+
+
+| Work package Name |  Uniform Dataset Format |
+| ----------------- | ----------------- | 
+| ID                | 4 | 
+| Summary           | Choosing uniform dataset format that can provide ease of performing operations such as (joins/filter/sort/elastic search etc). Also, implementation of adapters that can convert csv, xml and sql data into the choosen format. | 
+| Start Date        | 2018-10-30 |   
+| End Date          | 2018-11-30 |  
+| Tasks             | **Task 1.0** Research for choosing best data format for our IDA <br>**Task 1.1** Creation of Adapters with the ability to convert different data into our choosen format .<br> |   
+| Deliverable       | **Deliverable 1.0** Adapters which can convert different data format into one consistent data format <br>**Deliverable 1.1** Ability to add any data set into IDA <br> |
+| Responsible Member(s)       | Maqbool ur Rahim Khan, Asjad Sohail |
