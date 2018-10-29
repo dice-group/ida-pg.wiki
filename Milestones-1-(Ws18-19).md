@@ -48,3 +48,13 @@
 | Tasks             | **Task 1.0** Research for choosing best data format for our IDA <br>**Task 1.1** Creation of Adapters with the ability to convert different data into our choosen format .<br> |   
 | Deliverable       | **Deliverable 1.0** Adapters which can convert different data format into one consistent data format <br>**Deliverable 1.1** Ability to add any data set into IDA <br> |
 | Responsible Member(s)       | Maqbool ur Rahim Khan, Asjad Sohail |
+
+| Work package Name | Speech To Text Conversion |
+| ----------------- | ----------------- | 
+| ID                | 5 | 
+| Summary           | Implementation of API to provide speech to text input for IDA. | 
+| Start Date        | 2018-10-30 |   
+| End Date          | 2018-11-30 |  
+| Tasks             | **Task 1.0** Doing research on existing speech to text conversion apps. <br>**Task 1.1** Implementation/Adaptation of app to convert speech to text.<br> |   
+| Deliverable       | **Deliverable 1.0** REST API providing end point for speech to text conversion.<br> |
+| Responsible Member(s)       | Ali, Deepak|
