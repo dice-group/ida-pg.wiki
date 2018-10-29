@@ -62,7 +62,7 @@
 | Work package Name | Implementation of JUnit Tests |
 | ----------------- | ----------------- | 
 | ID                | 6 | 
-| Summary           | Implementation of JUnit tests for all the method calls involved in the following functionalities: <br> 1. Load Dataset <br> 2. BarGraph Generation <br> 3. Force Directed Graph Generation <br> 4. Data Clustering  | 
+| Summary           | Implementation of JUnit tests for all the method calls involved in the following functionalities: <br> 1. Load Dataset (Anu)<br> 2. BarGraph Generation (Anu)<br> 3. Force Directed Graph Generation (Nilanjan)<br> 4. Data Clustering (Nilanjan) | 
 | Start Date        | 2018-10-30 |   
 | End Date          | 2018-11-30 |  
 | Tasks             | **Task 6.0** Finding all the method calls for the aforementioned functionalities  <br>**Task 6.1** Implementation of JUnit Test cases for all the methods<br>**Task 6.2** Ensuring the maximum possible code coverage through codecov|   
