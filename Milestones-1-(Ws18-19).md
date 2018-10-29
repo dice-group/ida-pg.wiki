@@ -68,3 +68,13 @@
 | Tasks             | **Task 6.0** Finding all the method calls for the aforementioned functionalities  <br>**Task 6.1** Implementation of JUnit Test cases for all the methods<br>**Task 6.2** Ensuring the maximum possible code coverage through codecov|   
 | Deliverable       | **Deliverable 6.0** JUnit tests implementation for IDA<br> |
 | Responsible Member(s)       | Nilanjan, Anu, Maqbool, Asjad|
+
+| Work package Name | Implementation of JUnit Tests |
+| ----------------- | ----------------- | 
+| ID                | 7 | 
+| Summary           | Automating the deployment of IDA's required resources onto remote machine  | 
+| Start Date        | 2018-10-30 |   
+| End Date          | 2018-11-30 |  
+| Tasks             | **Task 7.0** Analyzing the manual deployment of IDA <br>**Task 7.1** Creation and testing of WebHook to GitHub<br>**Task 6.3** Integrating TravisCI to GitHub|   
+| Deliverable       | **Deliverable 7.0** Automating the pipeline from commit to deploy.|
+| Responsible Member(s)       | Aditya|
