@@ -69,7 +69,7 @@
 | Deliverable       | **Deliverable 6.0** JUnit tests implementation for IDA<br> |
 | Responsible Member(s)       | Nilanjan, Anu, Maqbool, Asjad|
 
-| Work package Name | Implementation of JUnit Tests |
+| Work package Name | IDA Deployment automation |
 | ----------------- | ----------------- | 
 | ID                | 7 | 
 | Summary           | Automating the deployment of IDA's required resources onto remote machine  | 
