@@ -4,7 +4,7 @@
 The logs are 
 
 # Which things are currently being logged?
-At the moment, the logging has been done for the following methods:
+At the moment, the logging has been done for the following type of methods:
 
 * Logging the Request to the controller methods of Message Rest Controller (as in upb.ida.rest.MessageRestController).
 * Logging the Response by the controller methods of Message Rest Controller (as in upb.ida.rest.MessageRestController).
@@ -21,3 +21,4 @@ And the log files are:
 * ida-ws-requests_responses.log
 
 # How to add/update custom configuration? 
+The configurations can be changed in the **log4j.properties** file. The file can be found in the folder **/ida/ida-ws/**
