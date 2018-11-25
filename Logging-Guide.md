@@ -1,7 +1,11 @@
 ## IDA Logging Guide
 
 # How are the logs being created?
-The logs are 
+For the creation of logs, we are using the Spring AOP. There is a **Aspect Component** created as upb.ida.logging.AspectLogger which has multiple pointcuts and logging methods. In our case, we are using the following methods of AOP:
+
+* @Before (When a particular method is called)
+* @AfterReturning (When a particular method finishes and it returns something)
+* @AfterThrowing(When an exception occurs in a particular method)
 
 # Which things are currently being logged?
 At the moment, the logging has been done for the following type of methods:
