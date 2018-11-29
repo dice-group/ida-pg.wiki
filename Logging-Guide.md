@@ -40,4 +40,4 @@ And the log files are:
 * ida-ws-requests_responses.log
 
 # How to add/update custom configuration? 
-The configurations can be updated in the **log4j.properties** file and the configuration file can be found in the folder **/ida/ida-ws/**.
+The configurations can be updated in the **log4j.properties** file and the configuration file can be found in the folder **/ida/ida-ws/src/main/resources**.
