@@ -1,6 +1,6 @@
 # **1.How selenium is configured/ functioning now**
 
-**Step1.** Create a Java Project in Eclipse
+**Step1.** Create a Java Project in Eclipse 
 **Step2.** Create a folder inside your existing Java project
 **Step3.** Download a Selenium jar (selenium-server-standalone-3.141.59) from https://www.seleniumhq.org/download/
 And add it to the above-mentioned folder.
