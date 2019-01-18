@@ -8,7 +8,7 @@ And add it to the above-mentioned folder.
 **Step 5.** Download Gecko driver from
   https://github.com/mozilla/geckodriver/releases
 . The physical location of this driver is referenced from the code.
-**Step6. **Add the reference code is as a simple Java class.
+**Step6.** Add the reference code is as a simple Java class.
  
 The existing code is only working on Mozilla Firefox browser. Firefox is internally configured by Selenium. Some configurations should be added If the code is to be run on other browsers.
 
