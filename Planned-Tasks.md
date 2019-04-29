@@ -43,20 +43,20 @@
 Out of the listed tasks, these are planned for this semester with rough time estimates:
 
 1. **Uniform data storage**
-    - [x] 1.1
-    - [ ] 1.2 (until 03.05.)
-    - [ ] 1.3 (until 13.05.)
+    - [x] 1.1 #120
+    - [ ] 1.2 (until 03.05.) #134
+    - [ ] 1.3 (until 13.05.) #136
 2. **User experience**
-    - [ ] 2.1.1 (until 06.05.)
-    - [ ] 2.1.2 (until 06.05.)
+    - [ ] 2.1.1 (until 06.05.) #137
+    - [ ] 2.1.2 (until 06.05.) #138
     - [ ] 2.2 (until 13.05.)
     - [ ] 2.3 (until 20.05.)
-    - [ ] 2.4 (until 31.05.)
+    - [ ] ~2.4 (until 31.05.)~ **shelved**
 3. **Code generation**
     - [ ] 3.1 (until 31.05. **? will maybe take a bit longer than that since research is involved**)
     - [ ] 3.2 (**? maybe not realistic for this semester, only if there is time left**)
-4. **Modularization**
-    - [ ] 4.1.1 (until 14.06. ? will maybe take a bit longer than that since research is involved)
-    - [ ] 4.1.2 (until 28.06.)
+4. ~**Modularization**~ **shelved**
+    - [ ] ~4.1.1 (until 14.06. ? will maybe take a bit longer than that since research is involved)~
+    - [ ] ~4.1.2 (until 28.06.)~
 5. **Natural language engine**
     - [ ] 5.1 Probably only start with the research and implementation, not sure yet how much will be completed by the end of the semester.
