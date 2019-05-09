@@ -2,20 +2,20 @@
 
 ## 1. Uniform Data Storage
 
-1. Dockerize IDA.
-2. *[depends on 1.1]* Add RDF database service to container stack. (e.g. Blazegraph or Jena TDB)
-3. *[depends on 1.2]* Uniform data format. Store all datasets in the RDF database. Maybe only limited to CSV->RDF conversion for now, since this is the only format relevant for the historians usecase.
+1. -[x] Dockerize IDA.
+2. -[x] *[depends on 1.1]* Add RDF database service to container stack. (e.g. Blazegraph or Jena TDB)
+3. (WIP) *[depends on 1.2]* Uniform data format. Store all datasets in the RDF database. Maybe only limited to CSV->RDF conversion for now, since this is the only format relevant for the historians usecase.
 
 ## 2. User Experience
 
-1. UI revamp:
+1. (WIP) UI revamp:
     1. Clean up IDA chatbot interface: Give more space to data visualizations, reduce chat area.
     2. Redesign user management interface to be consistent with the IDA chatbot interface.
-2. *[depends on 1.2]* User management. (user data stored in the RDF DB as well)
+2. (WIP) *[depends on 1.2]* User management. (user data stored in the RDF DB as well)
 3. *[depends on 1.3, 2.2]* Allow users to upload custom datasets.
-    1. *Server-side:* Implement server endpoint that accepts user data in various formats, converts it to RDF triples and persists it to the RDF DB.
+    1. (HOLD) *Server-side:* Implement server endpoint that accepts user data in various formats, converts it to RDF triples and persists it to the RDF DB.
     2. *Client-side:* Add an upload form.
-4. *[depends on 2.1, 2.2]* User workspace persistence.
+4. (HOLD) *[depends on 2.1, 2.2]* User workspace persistence.
     1. *Server-side:* Store users chat history, opened datasets, visualizations and data analyses in the RDF DB.
     2. *Client-side:* Sync the users UI state with the server.
 
@@ -24,7 +24,7 @@
 1. Implement an uninteractive code generator which gets a user request (task and parameters) and generates a code snippet that fulfills that request.
 2. *[depends on 3.1]* Make the code generator interactive, i.e. if the generator does not have enough information to find a likely code snippet, ask the user for more specific requirements.
 
-## 4. Modularization
+## 4. (HOLD) Modularization
 
 1. Modularize visualization plugins
     1. *Server-side:* Design a plugin interface to allow the IDA core to communicate with external visualization data providers. The external visualization providers will most likely be moved to separate containers and communicate with IDA over the network.
