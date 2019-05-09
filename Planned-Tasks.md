@@ -12,8 +12,8 @@
     1. Clean up IDA chatbot interface: Give more space to data visualizations, reduce chat area.
     2. Redesign user management interface to be consistent with the IDA chatbot interface.
 2. (WIP) *[depends on 1.2]* User management. (user data stored in the RDF DB as well)
-3. *[depends on 1.3, 2.2]* Allow users to upload custom datasets.
-    1. (HOLD) *Server-side:* Implement server endpoint that accepts user data in various formats, converts it to RDF triples and persists it to the RDF DB.
+3. (HOLD) *[depends on 1.3, 2.2]* Allow users to upload custom datasets.
+    1. *Server-side:* Implement server endpoint that accepts user data in various formats, converts it to RDF triples and persists it to the RDF DB.
     2. *Client-side:* Add an upload form.
 4. (HOLD) *[depends on 2.1, 2.2]* User workspace persistence.
     1. *Server-side:* Store users chat history, opened datasets, visualizations and data analyses in the RDF DB.
